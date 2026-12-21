@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "keffzye_server",
+  "version": "${version}",
+  "name": "Keffzye Server",
+  "description": "Private-server client modules with server permission enforcement.",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "gg.keffzye.common.KeffzyeCommon",
+      "gg.keffzye.server.KeffzyeServer"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "0.170.0+26.3"
+  },
+  "mixins": [
+    "keffzye.server.mixins.json"
+  ]
+}

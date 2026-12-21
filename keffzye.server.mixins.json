@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "refmap": "keffzye.refmap.json",
+  "package": "gg.keffzye.server.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "HitboxServerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
